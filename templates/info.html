@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Profil Abdul Kanan{% endblock %}
+
+{% block content %}
+<!-- Tambahkan Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<section class="profile-section">
+  <div class="container">
+    <div class="profile-content">
+      <!-- Teks Profil -->
+      <div class="profile-text">
+        <p class="welcome">DEVELOPER PROFILE</p>
+        <h1>Abdul <span class="name">Kanan</span></h1>
+        <h2>Mahasiswa Magister Pendidikan Biologi Universitas Negeri Yogyakarta</h2>
+        <p class="description"><b>Nim :</b>25031340025</p><n>
+
+        <!-- Media sosial -->
+        <div class="social-links">
+          <a href="mailto:abdulkhanan.2025@student.uny.ac.id" target="_blank">
+            <i class="fa-solid fa-envelope"></i> Email
+          </a>
+          <a href="https://instagram.com/ab.hna" target="_blank">
+            <i class="fa-brands fa-instagram"></i> Instagram
+          </a>
+        </div>
+      </div>
+
+      <!-- Foto Profil -->
+      <div class="profile-image">
+        <img src="{{ url_for('static', filename='images/profil.png') }}" alt="Abdul Kanan">
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

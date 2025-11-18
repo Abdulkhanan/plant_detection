@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<section class="hero-section">
+    <div class="hero-text">
+        <h1>Education Biotechnology</h1>
+        <p>
+            <b>Education Biotechnology </b>adalah platform pembelajaran bioteknologi berbasis digital yang 
+            menyediakan materi bioteknologi serta fitur AI sebagai bentuk penerapan bioteknologi untuk mendeteksi penyakit 
+            pada daun tomat secara interaktif dan aplikatif.
+        </p>
+        <a href="{{ url_for('materi') }}" class="btn-primary">Get Started</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="{{ url_for('static', filename='images/bahan ajar.png') }}" alt="Virtual Lab Illustration">
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,169 @@
+{
+  "materi": [
+    {
+      "id": "pendahuluan",
+      "judul": "Pendahuluan",
+      "submateri": [
+        {
+          "judul": "Bioteknologi",
+          "isi": "Bioteknologi merupakan salah satu bidang ilmu yang tumbuh pesat di abad modern dan memiliki peranan besar dalam berbagai aspek kehidupan manusia. Secara etimologis, istilah bioteknologi berasal dari dua kata Yunani, bios yang berarti kehidupan, dan technologia yang berarti penerapan pengetahuan untuk tujuan praktis. Dengan demikian, bioteknologi dapat diartikan sebagai penerapan ilmu biologi dan teknologi untuk memanfaatkan organisme hidup, sistem biologis, atau komponen seluler dalam menghasilkan produk dan layanan yang bermanfaat bagi manusia serta lingkungan. Pengertian ini menegaskan bahwa bioteknologi bukan hanya sekadar ilmu laboratorium, tetapi juga sebuah pendekatan multidisiplin yang menghubungkan biologi, kimia, teknik, dan informatika.\n Dalam praktiknya, bioteknologi memanfaatkan kemampuan alami makhluk hidup seperti mikroorganisme, tumbuhan, maupun hewan untuk mengubah bahan mentah menjadi produk bernilai ekonomi tinggi. Misalnya, pemanfaatan bakteri Lactobacillus dalam pembuatan yoghurt, atau ragi Saccharomyces cerevisiae dalam fermentasi roti dan minuman beralkohol. Melalui proses tersebut, manusia dapat meningkatkan nilai guna suatu bahan sekaligus menciptakan produk baru yang lebih bermanfaat. Seiring perkembangan ilmu pengetahuan, bioteknologi kini tidak hanya terbatas pada proses tradisional, tetapi juga melibatkan teknologi modern seperti manipulasi genetik dan kultur jaringan. \n Penerapan bioteknologi mencakup berbagai bidang, di antaranya kesehatan, pertanian, lingkungan, dan industri. Di bidang kesehatan, bioteknologi berperan dalam pengembangan vaksin, antibiotik, serta terapi gen untuk penyembuhan penyakit genetik. Di bidang pertanian, bioteknologi digunakan untuk menciptakan tanaman unggul yang tahan hama dan kekeringan, sementara di bidang lingkungan, teknologi ini membantu dalam pengolahan limbah serta produksi energi alternatif seperti bioetanol. Karena cakupannya luas, bioteknologi sering disebut sebagai ilmu masa depan yang memiliki potensi besar dalam meningkatkan kesejahteraan manusia secara global. \n Dengan perkembangan yang demikian cepat, bioteknologi kini menjadi salah satu kunci penting dalam menjawab tantangan global seperti krisis pangan, perubahan iklim, dan penyakit menular. Oleh karena itu, pemahaman tentang bioteknologi tidak hanya penting bagi kalangan ilmuwan, tetapi juga bagi masyarakat luas agar dapat memahami potensi dan risiko dari penerapan teknologi ini."
+        },
+        {
+          "judul": "Sejarah Perkembangan Bioteknologi",
+          "isi": "Perkembangan bioteknologi telah melalui perjalanan panjang yang mencerminkan kemajuan ilmu pengetahuan manusia. Sejak ribuan tahun lalu, manusia sebenarnya telah menerapkan prinsip-prinsip bioteknologi sederhana, meskipun belum menyadarinya secara ilmiah. Contohnya, proses fermentasi yang digunakan dalam pembuatan roti, bir, atau tempe merupakan bentuk bioteknologi konvensional. Orang Mesir kuno dan masyarakat Asia Timur telah menggunakan mikroorganisme seperti ragi dan bakteri asam laktat untuk mengubah bahan makanan menjadi produk baru dengan cita rasa dan daya simpan yang lebih baik. Inilah fase awal bioteknologi yang mengandalkan proses alami tanpa pemahaman mendalam tentang mikroorganisme atau DNA. \n Memasuki abad ke-19, bioteknologi mulai berkembang secara ilmiah setelah Louis Pasteur membuktikan bahwa fermentasi disebabkan oleh aktivitas mikroorganisme hidup, bukan reaksi kimia biasa. Penemuan ini menandai awal dari pendekatan ilmiah terhadap bioteknologi. Di awal abad ke-20, muncul berbagai penelitian yang memperdalam pemahaman tentang genetika dan biokimia, termasuk penemuan bahwa DNA merupakan bahan genetik utama oleh Avery, MacLeod, dan McCarty pada tahun 1944. Namun, tonggak besar terjadi pada tahun 1953 ketika James Watson dan Francis Crick menemukan struktur heliks ganda DNA. Penemuan ini menjadi dasar lahirnya bioteknologi modern karena membuka jalan bagi manipulasi genetik yang lebih terarah. \n Pada akhir abad ke-20 hingga awal abad ke-21, bioteknologi mengalami revolusi besar melalui kemajuan teknologi DNA rekombinan, kultur jaringan, dan bioteknologi molekuler. Ilmuwan mulai mampu menyisipkan gen dari satu spesies ke spesies lain untuk menghasilkan organisme transgenik. Selain itu, proyek besar seperti Human Genome Project yang selesai pada tahun 2003 membuka pemahaman mendalam tentang gen manusia dan kaitannya dengan penyakit. Saat ini, perkembangan bioteknologi semakin pesat dengan hadirnya teknologi seperti Clustered Regularly Interspaced Short Palindromic Repeats (CRISPR), yang memungkinkan pengeditan gen secara cepat dan presisi tinggi. Teknologi ini telah menjadi dasar berbagai penelitian dalam bidang kedokteran, pertanian, hingga pelestarian lingkungan. \n Secara global, bioteknologi juga telah menjadi motor penggerak inovasi ekonomi melalui lahirnya industri biofarmasi, bioenergi, dan bioteknologi pertanian. Negara-negara seperti Amerika Serikat, Jepang, Korea Selatan, dan Singapura menjadi pusat pengembangan bioteknologi dunia. Sementara itu, Indonesia juga mulai memperkuat posisinya melalui berbagai riset di bidang bioteknologi pangan, lingkungan, dan kesehatan. Dengan dukungan kebijakan riset dan kolaborasi internasional, masa depan bioteknologi di Indonesia memiliki potensi besar untuk terus tumbuh dan memberikan dampak nyata bagi kesejahteraan masyarakat."
+        },
+        {
+          "judul": "Manfaat Bioteknologi bagi Kehidupan dan Lingkungan",
+          "isi": "Bioteknologi memiliki manfaat luas di bidang kesehatan (produksi vaksin, antibiotik, terapi gen), pertanian (tanaman tahan hama), industri (bioetanol, enzim), dan lingkungan (bioremediasi). Ilmu ini membantu menjawab tantangan global seperti krisis pangan, penyakit menular, dan perubahan iklim.",
+                    "video_youtube": [
+            {
+              "judul": "Manfaat Bioteknologi",
+              "url": "https://www.youtube.com/watch?v=-etEvbbnDOQ"
+            }
+          ]
+        }
+          
+      ]
+    },
+    {
+      "id": "modern",
+      "judul": "Bioteknologi Modern",
+      "submateri": [
+        {
+          "judul": "Rekayasa Genetika",
+          "isi": "Rekayasa genetika adalah teknologi bioteknologi modern yang memungkinkan manusia memanipulasi materi genetik suatu organisme untuk mendapatkan sifat baru yang diinginkan. Teknologi ini dilakukan dengan cara memotong, memindahkan, atau menyisipkan gen dari satu organisme ke organisme lain menggunakan enzim restriksi dan vektor plasmid. Proses tersebut melahirkan istilah DNA rekombinan, yang menjadi dasar dari berbagai inovasi dalam bidang medis, pertanian, dan industri. Salah satu contoh paling terkenal adalah produksi insulin manusia oleh bakteri Escherichia coli yang telah dimodifikasi secara genetik. Penemuan ini mengubah dunia kedokteran dengan membuat pengobatan diabetes lebih terjangkau dan efisien. \n Selain di bidang medis, rekayasa genetika juga banyak diterapkan dalam sektor pertanian untuk menghasilkan tanaman unggul yang tahan terhadap hama, kekeringan, dan penyakit. Misalnya, tanaman padi dengan gen tahan kekeringan atau jagung Bt yang mengandung gen dari bakteri Bacillus thuringiensis yang berfungsi melindungi tanaman dari serangga. Rekayasa genetika memungkinkan produksi pangan yang lebih efisien dan berkelanjutan, terutama dalam menghadapi ancaman perubahan iklim global. Namun, penerapan teknologi ini tetap memerlukan pengawasan ketat agar tidak menimbulkan dampak ekologis atau etika yang merugikan. \n Dalam konteks riset terkini, muncul teknologi baru seperti CRISPR-Cas9, sebuah alat pengeditan gen yang mampu mengubah DNA dengan tingkat presisi tinggi. Teknologi ini memungkinkan penghapusan, penggantian, atau penambahan gen tertentu dengan cepat dan murah. CRISPR kini menjadi landasan penting dalam penelitian terapi gen untuk penyakit genetik, pengembangan tanaman supertahan hama, bahkan pengobatan kanker. Meski menjanjikan, tantangan etika dan keamanan masih menjadi fokus utama diskusi ilmiah global.",
+          "gambar": "/static/images/CRISPR_Cas9 Gene Editing.png",
+          "mekanisme": [
+            "<b>Mekanisme CRISPR/Cas9 Gene Editing:</b>",
+            "<b> Penargetan (Targeting):</b> Kompleks Cas9 dan sgRNA (single guide RNA) mencari urutan DNA target. Penargetan dimulai ketika sgRNA mengenali dan berpasangan dengan urutan DNA target di dekat urutan <b>PAM (Protospacer Adjacent Motif)</b>.",
+            "<b>Pemotongan (Cleavage):</b> Setelah pengenalan, enzim Cas9 membuat <b>Double-stranded break (pemotongan dua untai)</b> pada DNA target.",
+            "<b>Perbaikan DNA (Repair):</b> Sel kemudian berusaha memperbaiki pemotongan ini melalui dua jalur utama:",
+            "<b>Non-homologous End Joining (NHEJ):</b> Mekanisme perbaikan cepat yang seringkali <b>mengganggu gen target</b> (gene knockout). Proses ini menyebabkan penghapusan atau penambahan nukleotida, menghasilkan DNA yang terganggu (Disrupted DNA).",
+            "<b>Homology-directed Repair (HDR):</b> Mekanisme perbaikan presisi yang menggunakan <b>Donor DNA</b> sebagai cetakan. Ini memungkinkan para ilmuwan untuk <b>memperbaiki atau menyisipkan</b> urutan gen baru ke titik potong, menghasilkan DNA yang diperbaiki (Repaired DNA)."
+          ],
+          "video_youtube": [
+            {
+              "judul": "Rekayasa Genetika (CRISPR Cas9)",
+              "url": "https://www.youtube.com/watch?v=dijCs9XEm5I"
+            }
+          ]
+        },
+        {
+          "judul": "GMO (Genetically Modified Organism)",
+          "gambar": "/static/images/GMO.png",
+          "isi": "<b>Organisme hasil rekayasa genetika</b> atau Genetically Modified Organism (GMO) merupakan hasil penerapan langsung dari teknologi DNA rekombinan. GMO adalah organisme yang genetiknya diubah melalui penyisipan atau pengeditan gen untuk memperoleh sifat baru, seperti ketahanan terhadap hama, peningkatan nilai gizi, atau daya tahan terhadap lingkungan ekstrem.\nSeperti terlihat pada gambar, proses pembuatan GMO dimulai dari pemilihan varietas tanaman yang akan direkayasa (selection of cultivar for gene editing). Selanjutnya, ilmuwan melakukan pemilihan gen target dan perancangan gRNA untuk mengatur bagian DNA yang ingin diubah (selection of target genes, gRNA designing and cloning). Proses gene editing kemudian dilakukan untuk meningkatkan efisiensi penggunaan unsur hara atau sifat tertentu (gene editing for nutrient use efficiency). Setelah itu, hasil modifikasi DNA dimasukkan kembali ke tanaman melalui tahap transformasi dan regenerasi, hingga terbentuk tanaman baru yang telah mengalami perubahan genetik. Langkah terakhir adalah seleksi tanaman mutan dengan sifat unggul sesuai tujuan rekayasa genetik (selection for mutants with improved nutrient use efficiency).\nContoh GMO yang terkenal antara lain <b>jagung Bt</b> yang tahan terhadap serangan serangga, <b>kedelai tahan herbisida</b>, dan <b>padi emas (Golden Rice)</b> yang diperkaya vitamin A. Kehadiran GMO telah membawa revolusi dalam sektor pertanian karena meningkatkan produktivitas pangan dan mengurangi penggunaan pestisida kimia yang berbahaya bagi lingkungan.\nNamun, penggunaan GMO juga menimbulkan perdebatan dan kekhawatiran etis maupun ekologis. Sebagian ilmuwan dan masyarakat menyoroti potensi efek jangka panjang terhadap kesehatan manusia dan keanekaragaman hayati, seperti kemungkinan munculnya alergi baru, penurunan populasi serangga alami, atau penyebaran gen ke spesies liar. Karena itu, banyak negara memberlakukan regulasi ketat terhadap uji keamanan pangan dan lingkungan sebelum GMO dilepas ke pasaran. Di Indonesia, pengawasan dilakukan oleh <b>Badan Pengawas Obat dan Makanan (BPOM)</b> serta <b>Kementerian Pertanian</b> melalui pedoman penilaian keamanan hayati untuk tanaman transgenik.\nMeskipun menuai pro dan kontra, penelitian tentang GMO terus berkembang menuju teknologi yang lebih aman dan ramah lingkungan. Inovasi seperti <b>cisgenesis</b> dan <b>gene silencing</b> memungkinkan pengubahan gen tanpa menambahkan DNA dari spesies lain, sehingga mengurangi risiko ekologis. Dengan pendekatan yang hati-hati, transparan, dan berbasis bukti ilmiah, GMO berpotensi menjadi solusi penting untuk ketahanan pangan global di masa depan.",
+          
+          "mekanisme": [
+            "<b>GMO dengan CRISPR/Cas9 (Contoh: Efisiensi Nutrisi):</b>",
+            "<b>Seleksi Kultivar:</b> Memilih kultivar tanaman awal yang akan dimodifikasi.",
+            "<b>Seleksi Target Gen dan Desain gRNA:</b> Mengidentifikasi gen yang mengatur efisiensi penggunaan nutrisi (seperti P, K, N, Fe) dan merancang <b>gRNA</b> (guide RNA) untuk menargetkan gen tersebut.",
+            "<b>Penyuntingan Gen (Gene Editing):</b> Melakukan modifikasi spesifik pada gen target menggunakan teknik penyuntingan gen (misalnya, CRISPR/Cas9) untuk meningkatkan efisiensinya.",
+            "<b>Transformasi dan Regenerasi:</b> Memasukkan konstruksi gen yang telah dimodifikasi ke dalam sel tanaman (transformasi) dan menumbuhkannya kembali menjadi tanaman utuh di laboratorium (regenerasi).",
+            "<b>Seleksi Mutan:</b> Memilih tanaman mutan yang berhasil mengalami penyuntingan gen dan menunjukkan <b>peningkatan efisiensi penggunaan nutrisi</b> yang lebih baik."
+          ],
+            "referensi": [
+            {
+              "judul": "Genetically modified organism",
+              "url": "https://journals.sagepub.com/doi/abs/10.1177/0306312706059461?casa_token=yO33TGTQxLgAAAAA:LjyyL-NrjWMMew4Rse4GikzGsjZJSn5XTZyeSzmI0_4_SdHfVtZMhnevsfRPsq66V003ivWPsSZBQho"
+            }
+            ],
+            "video_youtube": [
+            {
+              "judul": "Gmo Tanaman",
+              "url": "https://www.youtube.com/watch?v=jYjvJyEMHZ4"
+            }
+          ]
+          
+        },
+        {
+          "judul": "Kloning Hewan",
+          "gambar": "/static/images/kloning.png",
+          "isi": "<b>Kloning hewan</b> merupakan salah satu pencapaian paling fenomenal dalam dunia bioteknologi. Proses kloning dilakukan dengan teknik <b>Somatic Cell Nuclear Transfer (SCNT)</b>, yaitu memindahkan inti sel somatik dari satu organisme ke dalam sel telur yang intinya telah dihapus. Seperti terlihat pada gambar, inti sel dari donor sel somatik (nucleus donor) diambil dan dimasukkan ke dalam sel telur tanpa inti (enucleated egg cell) dari donor sel telur (egg cell donor). Setelah kedua sel disatukan (fused cell), terbentuklah embrio yang kemudian ditanamkan ke dalam rahim induk pengganti (foster mother) hingga akhirnya lahir hewan kloning, seperti anak domba <b>Dolly</b> yang identik secara genetik dengan donor intinya.\nKeberhasilan pertama teknik ini terjadi pada tahun 1996 ketika para ilmuwan di Skotlandia berhasil menciptakan domba bernama <b>Dolly</b>. Kloning Dolly menjadi tonggak sejarah karena membuktikan bahwa hewan dewasa dapat direplikasi secara genetik.\nDalam perkembangannya, kloning hewan banyak dimanfaatkan untuk keperluan medis, penelitian, dan konservasi. Dalam bidang medis, hewan hasil kloning dapat digunakan sebagai model penelitian penyakit genetik dan sumber organ untuk transplantasi. Sementara dalam bidang konservasi, teknologi ini digunakan untuk menyelamatkan spesies langka seperti banteng atau kucing liar Asia. Beberapa perusahaan bioteknologi juga memanfaatkan kloning untuk menghasilkan ternak unggul dengan produktivitas tinggi dan sifat genetik stabil.\nMeskipun memiliki potensi besar, kloning hewan masih menimbulkan perdebatan etika. Tingkat keberhasilannya yang rendah, risiko kelainan genetik, serta penderitaan hewan hasil kloning menjadi isu utama yang perlu dikaji. Oleh karena itu, banyak negara membatasi praktik kloning hanya untuk tujuan penelitian ilmiah dan pelestarian spesies, bukan untuk reproduksi massal.",
+          "mekanisme": [
+            "<b>Mekanisme Kloning (Somatic Cell Nuclear Transfer / SCNT):</b>",
+            "<b>Sel Telur Donor:</b> Mengambil sel telur yang belum dibuahi dari domba donor sel telur (Egg cell donor).",
+            "<b>Enukleasi:</b> Inti sel telur yang mengandung DNA dihilangkan, menyisakan <b>Enucleated egg cell</b> (sel telur tanpa inti).",
+            "<b>Sel Nukleus Donor:</b> Mengambil sel somatik (misalnya, sel kelenjar susu / Mammary gland cell) dari domba donor nukleus (Nucleus donor).",
+            "<b>Transfer Inti:</b> Inti dari sel somatik (yang mengandung seluruh DNA) dipindahkan ke dalam sel telur yang telah di-enukleasi, menghasilkan <b>Fused cell</b> (Sel gabungan).",
+            "<b>Stimulasi dan Pembentukan Embrio:</b> Sel gabungan distimulasi dengan kejutan listrik atau zat kimia agar mulai membelah diri dan berkembang menjadi <b>Embryo</b>.",
+            "<b>Implantasi:</b> Embrio ditanamkan ke dalam rahim <b>Foster mother</b> (Ibu pengganti).",
+            "<b>Kelahiran Klon:</b> Anak domba yang lahir (Cloned lamb) <b>identik secara genetik</b> dengan domba donor nukleus."
+          ],
+              "referensi": [
+            {
+              "judul": "Kloning Hewan",
+              "url": "https://link.springer.com/article/10.1186/1477-7827-1-98"
+            }
+          ],
+          "video_youtube": [
+            {
+              "judul": "Kloning Hewan",
+              "url": "https://www.youtube.com/watch?v=m2OWKr9j-4A"
+            }
+          ]
+        },
+        {
+          "judul": "Vaksin",
+          "gambar": "/static/images/covid vaksin.png",
+          "isi": "Teknologi <b>vaksin mRNA</b> bekerja dengan cara para peneliti menciptakan urutan mRNA yang membawa informasi genetik untuk membentuk protein spike, yaitu bagian penting dari virus SARS-CoV-2 yang digunakan untuk menempel pada sel inang. Urutan mRNA ini kemudian dikemas dalam lapisan lipid (lemak) agar terlindungi dan dapat masuk ke dalam tubuh manusia. Setelah vaksin disuntikkan, sel tubuh menerima dan membaca instruksi mRNA tersebut, kemudian memproduksi protein spike tiruan. Protein spike ini tidak berbahaya, tetapi cukup untuk merangsang sistem kekebalan tubuh agar mengenali dan membentuk antibodi pelindung. Ketika virus asli masuk ke tubuh, sistem imun sudah siap menetralkan virus dengan cepat sehingga infeksi dapat dicegah atau menjadi lebih ringan. Mekanisme ini menggambarkan cara kerja vaksin mRNA modern seperti <b>Pfizer-BioNTech</b> dan <b>Moderna</b>, yang dikembangkan menggunakan teknologi bioteknologi molekuler mutakhir (sumber: MDPI – How an RNA Vaccine Works Against COVID-19).\nIndonesia merupakan salah satu negara yang aktif mengembangkan bioteknologi kesehatan, terutama dalam produksi vaksin lokal untuk memperkuat kemandirian di bidang medis. Dua hasil penting dari upaya tersebut adalah <b>Vaksin Merah Putih (Inavac)</b> dan <b>Vaksin Indovac</b>. Vaksin Merah Putih dikembangkan oleh Universitas Airlangga bekerja sama dengan PT Biotis Pharmaceutical Indonesia menggunakan platform virus inaktivasi SARS-CoV-2, yaitu virus yang sudah dilemahkan sehingga aman digunakan tetapi tetap mampu menimbulkan respons imun.\nSementara itu, Vaksin Indovac merupakan hasil kolaborasi antara PT Bio Farma dan Universitas Indonesia dengan platform protein subunit rekombinan, yang serupa dengan mekanisme vaksin berbasis protein spike seperti pada vaksin mRNA. Kedua vaksin tersebut telah memperoleh izin edar darurat dari BPOM dan menjadi tonggak penting dalam perjalanan Indonesia menuju kemandirian bioteknologi medis.\nSelain vaksin COVID-19, lembaga seperti BRIN, Lembaga Eijkman, dan LIPI juga tengah mengembangkan vaksin untuk penyakit endemik seperti demam berdarah, polio, dan flu burung. Upaya-upaya ini memperlihatkan pentingnya bioteknologi dalam meningkatkan ketahanan kesehatan nasional, serta membangun fondasi agar Indonesia tidak hanya menjadi pengguna teknologi vaksin, tetapi juga produsen dan pengekspor produk bioteknologi di masa depan.\nDengan perkembangan riset yang semakin pesat, kolaborasi antara lembaga riset, universitas, dan industri farmasi nasional menjadi kunci utama untuk mewujudkan kemandirian dan ketahanan kesehatan Indonesia. Bioteknologi, termasuk pengembangan vaksin seperti yang ditunjukkan pada gambar mekanisme vaksin mRNA, akan terus menjadi pilar utama dalam menghadapi tantangan kesehatan global di masa depan.",
+          "mekanisme": [
+            "<b>Mekanisme Kerja Vaksin mRNA (Contoh: Melawan COVID-19):</b>",
+            "<b>Pembuatan mRNA:</b> Peneliti membuat urutan mRNA yang mengkode untuk protein <b>spike</b> virus (mRNA Sequence).",
+            "<b>Pelapisan Lipid:</b> Urutan RNA tersebut, yang berfungsi sebagai cetakan untuk protein <b>spike</b>, dibungkus dalam lapisan lipid (Coating of Lipid) untuk pengiriman yang aman ke dalam sel.",
+            "<b>Penerjemahan Seluler:</b> Setelah disuntikkan, sel-sel tubuh menginterpretasikan informasi dalam mRNA untuk menciptakan jutaan salinan protein <b>spike</b>.",
+            "<b>Stimulasi Imunitas:</b> Ketika protein <b>spike</b> masuk ke luar sel, fragmen protein tersebut menstimulasi sistem kekebalan tubuh untuk menghasilkan <b>Antibodies</b> (Antibodi) yang dapat melawan virus yang sebenarnya (Coronavirus)."
+          ],
+          "referensi": [
+            {
+              "judul": "Vaksin",
+              "url": "https://journalofmedula.com/index.php/medula/article/view/176"
+            }
+          ],
+          "video_youtube": [
+            {
+              "judul": "Vaksin",
+              "url": "https://www.youtube.com/watch?v=FVMEnmlZ9z0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-detection",
+      "judul": "AI Detection",
+      "submateri": [
+        {
+          "judul": "Deteksi Penyakit Tanaman dengan AI",
+          "isi": "Kecerdasan buatan (AI) digunakan dalam bioteknologi untuk mendeteksi penyakit tanaman melalui analisis citra digital daun. Model berbasis CNN seperti EfficientNet mampu mengenali pola penyakit dengan akurasi tinggi."
+        },
+        {
+          "judul": "Integrasi AI dalam Bioteknologi",
+          "gambar": [
+            "/static/images/penyakit.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bioetika",
+      "judul": "Bioetika dan Problem Bioteknologi",
+      "submateri": [
+        {
+          "judul": "Konsep Bioetika",
+          "isi": "Bioetika adalah cabang filsafat terapan yang mempelajari implikasi moral dan sosial dari penerapan ilmu bioteknologi. Dalam konteks modern, bioetika berfungsi sebagai pedoman untuk memastikan bahwa kemajuan sains tidak bertentangan dengan nilai-nilai kemanusiaan, keadilan sosial, dan keberlanjutan lingkungan. Penerapan bioteknologi seperti kloning, terapi gen, dan riset sel punca seringkali menimbulkan dilema etis karena menyangkut kehidupan, integritas biologis, serta hak individu. Oleh karena itu, pengembangan bioteknologi perlu dikawal dengan prinsip-prinsip bioetika agar tidak melampaui batas moral dan hukum.\nEvaluasi bioetika dilakukan berdasarkan empat prinsip utama yang diperkenalkan oleh Beauchamp dan Childress, yaitu otonomi, tidak merugikan (<b>non-maleficence</b>), memberi manfaat (<b>beneficence</b>), dan keadilan (<b>justice</b>). Prinsip otonomi menekankan hak individu untuk menentukan keputusan terhadap tubuhnya sendiri, sedangkan prinsip keadilan menuntut distribusi manfaat dan risiko secara merata bagi masyarakat. Dalam penelitian bioteknologi, evaluasi etika mencakup aspek persetujuan subjek uji, keamanan produk, dampak terhadap ekosistem, dan keseimbangan sosial-ekonomi.\nLembaga internasional seperti UNESCO melalui Universal Declaration on Bioethics and Human Rights (2005) menegaskan bahwa setiap negara wajib memastikan bioteknologi diterapkan secara bertanggung jawab. Di Indonesia, aspek bioetika diatur melalui Komisi Nasional Etik Penelitian Kesehatan (<b>KNEPK</b>) yang mengawasi riset berbasis bioteknologi agar tetap mematuhi standar kemanusiaan dan keselamatan publik. Dengan demikian, bioetika bukanlah penghambat kemajuan sains, melainkan alat pengarah agar inovasi bioteknologi berkembang sejalan dengan nilai moral dan kesejahteraan manusia."
+
+        },
+        {
+          "judul": "Masalah Etika dalam Bioteknologi",
+          "isi": "Kloning, terapi gen, dan riset stem cell menimbulkan dilema moral karena menyangkut kehidupan dan hak individu. Prinsip utama bioetika meliputi otonomi, tidak merugikan, memberi manfaat, dan keadilan.",
+          "video_youtube": [
+            {
+              "judul": "Rekayasa Genetika",
+              "url": "https://www.youtube.com/watch?v=frOgRevqE60"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

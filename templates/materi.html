@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Materi Pembelajaran{% endblock %}
+
+{% block content %}
+<section class="materi-section">
+  <h2>Materi Pembelajaran</h2>
+
+  <div class="materi-container">
+      <div class="materi-card">
+  <h3>Pendahuluan</h3>
+  <p>Mengenal dasar-dasar bioteknologi, sejarah perkembangannya, serta manfaatnya dalam kehidupan manusia dan lingkungan.</p>
+  <button class="btn-learn" data-materi="pendahuluan">Pelajari Lebih Lanjut</button>
+</div>
+
+
+<div class="materi-card">
+  <h3>Bioteknologi Modern</h3>
+  <p>Memahami konsep bioteknologi modern seperti rekayasa genetika, GMO, kloning hewan, vaksin, dan stem cell.</p>
+  <button class="btn-learn" data-materi="modern">Pelajari Lebih Lanjut</button>
+</div>
+
+<div class="materi-card">
+  <h3>AI Detection</h3>
+  <p>Mempelajari penggunaan kecerdasan buatan dalam mendeteksi penyakit tanaman secara otomatis dengan teknologi citra digital.</p>
+  <button class="btn-learn" data-materi="ai-detection">Pelajari Lebih Lanjut</button>
+</div>
+
+<div class="materi-card">
+  <h3>Bioetika dan Problem Bioteknologi</h3>
+  <p>Menganalisis prinsip bioetika dan tanggung jawab ilmiah dalam penerapan bioteknologi modern.</p>
+  <button class="btn-learn" data-materi="bioetika">Pelajari Lebih Lanjut</button>
+</div>
+
+  </div>
+
+  <!-- Area menampilkan isi materi -->
+  <div id="materi-content" class="materi-content" style="display: none;"></div>
+</section>
+
+<script src="{{ url_for('static', filename='js/materi.js') }}"></script>
+{% endblock %}
